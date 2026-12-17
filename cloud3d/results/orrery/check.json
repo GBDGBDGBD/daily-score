@@ -27,22 +27,22 @@
     "obj": {
       "bytes": 3268048,
       "triangles": 44348,
-      "sha256": "5ccfa8d977cfbe60f63e02167cf7c0dae2d626a84bf62974cffe082868b9c1ee"
+      "sha256": "11b1648f5331b45236fc80fc5b9e671b23f9177228026f7df5f8c32d6b157777"
     },
     "stl": {
       "bytes": 2217484,
       "triangles": 44348,
-      "sha256": "72dd80efc2e7625222c0a0c48cb12a78c4e1218f0b5aa066c562c1713e19ab51"
+      "sha256": "3990580fc5fcb299133bc15897903737380fe3d5c47123022cf425bb173e872f"
     },
     "glb": {
-      "bytes": 949080,
+      "bytes": 949076,
       "triangles": 44348,
-      "sha256": "dfd7017946c0a69dc5b8d4cac1040c16e5662a86d0751ef0df075e8f3ab8e4cd"
+      "sha256": "e202b956d802bbe8aae10e2b6eda3059a8d2d3449d63ef2092bc8eac24cd8c1c"
     },
     "blend": {
       "bytes": 2879096,
       "triangles": 44348,
-      "sha256": "99e12d8cddc85b2ed17c61e33176a5c82113a9902bc8c8867bf25718c34eb68b"
+      "sha256": "5c98e446c0410810ee5fc35b0eaa12a6e8bb82df7bc6017ecc27d6da65793785"
     }
   }
 }

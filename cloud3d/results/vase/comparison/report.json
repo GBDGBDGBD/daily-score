@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "diagnostic",
-  "reference": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/vase/pass0.png",
-  "candidate": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/vase/hero.png",
+  "reference": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/vase/pass0.png",
+  "candidate": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/vase/hero.png",
   "spec": null,
   "source_dimensions_wh": {
     "reference": [
@@ -137,8 +137,8 @@
   },
   "aligned_landmarks": [],
   "artifacts": {
-    "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/vase/comparison/report.json",
-    "overlay": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/vase/comparison/overlay.png",
-    "side_by_side": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/vase/comparison/side_by_side.png"
+    "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/vase/comparison/report.json",
+    "overlay": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/vase/comparison/overlay.png",
+    "side_by_side": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/vase/comparison/side_by_side.png"
   }
 }

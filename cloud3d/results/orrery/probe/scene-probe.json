@@ -3,9 +3,9 @@
   "blender_version": "4.5.3 LTS",
   "source_blend": null,
   "source_saved_by_probe": false,
-  "run_id": "8c345bb3c39e4e7e8e4336078ef68261",
-  "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/orrery/probe/scene-probe.json",
-  "output_directory": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/orrery/probe",
+  "run_id": "1acca79bbadf477cab0841ebf69db17e",
+  "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/orrery/probe/scene-probe.json",
+  "output_directory": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.5SH7a0Eh/orrery/probe",
   "status": "complete",
   "scene": "Scene",
   "view_layer": "ViewLayer",
@@ -343,7 +343,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.763354182982793,
+        "signed_volume_world_cubed": 0.7633541829827932,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1243,7 +1243,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0046366207333471314,
+        "signed_volume_world_cubed": 0.004636620733347132,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1343,7 +1343,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319872929623775,
+        "signed_volume_world_cubed": 0.0011319872929623778,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1443,7 +1443,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319871674731262,
+        "signed_volume_world_cubed": 0.0011319871674731264,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1643,7 +1643,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319876998964692,
+        "signed_volume_world_cubed": 0.0011319876998964694,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1743,7 +1743,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.001131987629995434,
+        "signed_volume_world_cubed": 0.0011319876299954342,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -1843,7 +1843,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.004636622200081313,
+        "signed_volume_world_cubed": 0.004636622200081314,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -2143,7 +2143,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.004636621959033379,
+        "signed_volume_world_cubed": 0.004636621959033378,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -2243,7 +2243,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319871674731264,
+        "signed_volume_world_cubed": 0.0011319871674731262,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -2343,7 +2343,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319872929623775,
+        "signed_volume_world_cubed": 0.0011319872929623778,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -2543,7 +2543,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319872929623775,
+        "signed_volume_world_cubed": 0.0011319872929623773,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -3043,7 +3043,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.004636622200081311,
+        "signed_volume_world_cubed": 0.004636622200081314,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
@@ -3243,7 +3243,7 @@
         "inconsistently_wound_edges": 0,
         "connected_components": 1,
         "edge_closed": true,
-        "signed_volume_world_cubed": 0.0011319876998964699,
+        "signed_volume_world_cubed": 0.0011319876998964697,
         "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
       }
     },
