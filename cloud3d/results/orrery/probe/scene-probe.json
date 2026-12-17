@@ -1,0 +1,3934 @@
+{
+  "schema": "blender-workbench.scene-probe.v1",
+  "blender_version": "4.5.3 LTS",
+  "source_blend": null,
+  "source_saved_by_probe": false,
+  "run_id": "8c345bb3c39e4e7e8e4336078ef68261",
+  "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/orrery/probe/scene-probe.json",
+  "output_directory": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/orrery/probe",
+  "status": "complete",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1,
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0
+  },
+  "original_render_settings": {
+    "engine": "CYCLES",
+    "resolution": [
+      448,
+      448
+    ],
+    "resolution_percentage": 100,
+    "pixel_aspect": [
+      1.0,
+      1.0
+    ],
+    "film_transparent": true,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "display_device": "sRGB",
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "compositing": true,
+    "sequencer": true,
+    "multiview": false,
+    "cycles_samples": 8,
+    "cycles_adaptive_sampling": true
+  },
+  "pixel_convention": "Top-left origin, continuous image-edge coordinates: x=ndc.x*width, y=(1-ndc.y)*height.",
+  "landmark_semantics": "Object-local coordinates transformed by evaluated object matrix; not bound to deformed vertices. Occlusion is not tested.",
+  "limitations": [
+    "Topology is evaluated in the active viewport dependency graph, not the render dependency graph. Render-dependent nodes, modifiers and visibility can differ.",
+    "Geometry checks are diagnostics, not CAD validity, manufacturing suitability, intersection or complete manifoldness proof."
+  ],
+  "objects": [
+    {
+      "name": "Plinth",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.9399999976158142,
+          -0.9399999976158142,
+          -1.7400000095367432
+        ],
+        "bounds_max": [
+          0.9399999976158142,
+          0.9399999976158142,
+          -1.0499999523162842
+        ],
+        "dimensions": [
+          1.8799999952316284,
+          1.8799999952316284,
+          0.690000057220459
+        ],
+        "vertices": 576,
+        "edges": 1056,
+        "faces": 482,
+        "triangles": 1148,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 7.544900043106082e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.810008959695039,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -1.600000023841858
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        -1.600000023841858
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.9600000381469727,
+          -0.9600000381469727,
+          -1.6399999856948853
+        ],
+        "bounds_max": [
+          0.9600000381469727,
+          0.9600000381469727,
+          -1.5600000619888306
+        ],
+        "dimensions": [
+          1.9200000762939453,
+          1.9200000762939453,
+          0.07999992370605469
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 7.379200573730486e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.027718018094172802,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Planet",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.5699999928474426,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.5699999928474426,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.5699999928474426,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        0.5699999928474426,
+        0.5699999928474426,
+        0.5699999928474426
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.1851930022239685,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.5699994564056396,
+          -0.569999635219574,
+          -0.5699999928474426
+        ],
+        "bounds_max": [
+          0.5699998140335083,
+          0.5699999928474426,
+          0.5699999928474426
+        ],
+        "dimensions": [
+          1.139999270439148,
+          1.1399996280670166,
+          1.1399999856948853
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 3.898797455979065e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.763354182982793,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.001",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.36000001430511475
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        -0.36000001430511475
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.45221665501594543,
+          -0.45221665501594543,
+          -0.36900001764297485
+        ],
+        "bounds_max": [
+          0.45221665501594543,
+          0.45221665501594543,
+          -0.35100001096725464
+        ],
+        "dimensions": [
+          0.9044333100318909,
+          0.9044333100318909,
+          0.018000006675720215
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.6363232248308108e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0006760147028483513,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.002",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.18000000715255737
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        -0.18000000715255737
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.5508865118026733,
+          -0.5508865118026733,
+          -0.18900001049041748
+        ],
+        "bounds_max": [
+          0.5508865118026733,
+          0.5508865118026733,
+          -0.17100000381469727
+        ],
+        "dimensions": [
+          1.1017730236053467,
+          1.1017730236053467,
+          0.018000006675720215
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 2.4281315913292616e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0008265076187032313,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.003",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.5799999833106995,
+          -0.5799999833106995,
+          -0.008999999612569809
+        ],
+        "bounds_max": [
+          0.5799999833106995,
+          0.5799999833106995,
+          0.008999999612569809
+        ],
+        "dimensions": [
+          1.159999966621399,
+          1.159999966621399,
+          0.017999999225139618
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 2.691523845095398e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0008709120925927581,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.004",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.18000000715255737
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.18000000715255737
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.5508865118026733,
+          -0.5508865118026733,
+          0.17100000381469727
+        ],
+        "bounds_max": [
+          0.5508865118026733,
+          0.5508865118026733,
+          0.18900001049041748
+        ],
+        "dimensions": [
+          1.1017730236053467,
+          1.1017730236053467,
+          0.018000006675720215
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 2.4281315913292616e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0008265076187032313,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.005",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.36000001430511475
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.36000001430511475
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.45221665501594543,
+          -0.45221665501594543,
+          0.35100001096725464
+        ],
+        "bounds_max": [
+          0.45221665501594543,
+          0.45221665501594543,
+          0.36900001764297485
+        ],
+        "dimensions": [
+          0.9044333100318909,
+          0.9044333100318909,
+          0.018000006675720215
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.6363232248308108e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0006760147028483513,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.006",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.9553365111351013,
+          0.2709338366985321,
+          0.11801287531852722,
+          0.0
+        ],
+        [
+          3.599234466022949e-09,
+          0.3993394374847412,
+          -0.9168031215667725,
+          0.0
+        ],
+        [
+          -0.29552018642425537,
+          0.8758555054664612,
+          0.38150355219841003,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.1600000858306885,
+        0.29999998211860657,
+        3.767504530571841e-09
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.8504029512405396,
+          -0.35828012228012085,
+          -0.793939471244812
+        ],
+        "bounds_max": [
+          0.8504028916358948,
+          0.35828012228012085,
+          0.7939394116401672
+        ],
+        "dimensions": [
+          1.7008058428764343,
+          0.7165602445602417,
+          1.5878788828849792
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.927558445958901e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0113935877323423,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.007",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.47534772753715515,
+          0.08531493693590164,
+          0.8756517171859741,
+          0.0
+        ],
+        [
+          0.8286811113357544,
+          0.2908956706523895,
+          -0.4781917333602905,
+          0.0
+        ],
+        [
+          -0.29552018642425537,
+          0.9529433846473694,
+          0.06757771968841553,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.5000001192092896,
+        0.29999998211860657,
+        1.0500000715255737
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.5339770913124084,
+          -0.9489008188247681,
+          -1.0744407176971436
+        ],
+        "bounds_max": [
+          0.5339770913124084,
+          0.9489008784294128,
+          1.074440598487854
+        ],
+        "dimensions": [
+          1.067954182624817,
+          1.897801697254181,
+          2.1488813161849976
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 9.359868329335657e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.014413361129428825,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.008",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          -0.4822978079319,
+          0.08576388657093048,
+          0.8717989325523376,
+          0.0
+        ],
+        [
+          0.8246554136276245,
+          0.38017892837524414,
+          0.41881662607192993,
+          0.0
+        ],
+        [
+          -0.29552024602890015,
+          0.9209280610084534,
+          -0.25408512353897095,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.8400001525878906,
+        0.30000004172325134,
+        2.0999999046325684
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.6490129232406616,
+          -1.1792320013046265,
+          -1.2544264793395996
+        ],
+        "bounds_max": [
+          0.6490129232406616,
+          1.179231882095337,
+          1.25442636013031
+        ],
+        "dimensions": [
+          1.2980258464813232,
+          2.3584638833999634,
+          2.5088528394699097
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.354156555755182e-11,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.017433537151668208,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          1.4800000190734863
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.4800000190734863,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          1.376000165939331,
+          -0.10399993509054184,
+          -0.10400000214576721
+        ],
+        "bounds_max": [
+          1.5839999914169312,
+          0.10400000214576721,
+          0.10400000214576721
+        ],
+        "dimensions": [
+          0.2079998254776001,
+          0.20799993723630905,
+          0.20800000429153442
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979190307429895e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0046366207333471314,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.001",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          1.429570198059082
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          0.38305220007896423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.429570198059082,
+        0.0,
+        0.38305220007896423
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          1.3645702600479126,
+          -0.06499995291233063,
+          0.31805220246315
+        ],
+        "bounds_max": [
+          1.4945701360702515,
+          0.06499999761581421,
+          0.44805219769477844
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319872929623775,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.002",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          1.2817175388336182
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          0.7400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.2817175388336182,
+        0.0,
+        0.7400000095367432
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          1.2167176008224487,
+          -0.06499995291233063,
+          0.675000011920929
+        ],
+        "bounds_max": [
+          1.3467174768447876,
+          0.06499999761581421,
+          0.8050000071525574
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319871674731262,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.003",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          1.046518087387085
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          1.046518087387085
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.046518087387085,
+        0.0,
+        1.046518087387085
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.9425181746482849,
+          -0.10399993509054184,
+          0.9425181150436401
+        ],
+        "bounds_max": [
+          1.1505180597305298,
+          0.10400000214576721,
+          1.1505180597305298
+        ],
+        "dimensions": [
+          0.20799988508224487,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979190307428473e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636621871385532,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.004",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          0.7400000095367432
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          1.2817175388336182
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.7400000095367432,
+        0.0,
+        1.2817175388336182
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.6750000715255737,
+          -0.06499995291233063,
+          1.2167174816131592
+        ],
+        "bounds_max": [
+          0.8050000071525574,
+          0.06499999761581421,
+          1.3467175960540771
+        ],
+        "dimensions": [
+          0.12999993562698364,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.070000015499176e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319876998964692,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.005",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          0.38305220007896423
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          1.429570198059082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.38305220007896423,
+        0.0,
+        1.429570198059082
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.3180522620677948,
+          -0.06499995291233063,
+          1.364570140838623
+        ],
+        "bounds_max": [
+          0.44805216789245605,
+          0.06499999761581421,
+          1.494570255279541
+        ],
+        "dimensions": [
+          0.12999990582466125,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.0699992406392666e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.001131987629995434,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.006",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          9.062386312083548e-17
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          1.4800000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        9.062386312083548e-17,
+        0.0,
+        1.4800000190734863
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.10399990528821945,
+          -0.10399993509054184,
+          1.3760000467300415
+        ],
+        "bounds_max": [
+          0.10399997234344482,
+          0.10400000214576721,
+          1.5839999914169312
+        ],
+        "dimensions": [
+          0.20799987763166428,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979189997484496e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636622200081313,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.007",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -0.38305220007896423
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          1.429570198059082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -0.38305220007896423,
+        0.0,
+        1.429570198059082
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.44805213809013367,
+          -0.06499995291233063,
+          1.364570140838623
+        ],
+        "bounds_max": [
+          -0.3180522322654724,
+          0.06499999761581421,
+          1.494570255279541
+        ],
+        "dimensions": [
+          0.12999990582466125,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.0699992406392666e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.001131987629995434,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.008",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -0.7400000095367432
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          1.2817175388336182
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -0.7400000095367432,
+        0.0,
+        1.2817175388336182
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.8049999475479126,
+          -0.06499995291233063,
+          1.2167174816131592
+        ],
+        "bounds_max": [
+          -0.675000011920929,
+          0.06499999761581421,
+          1.3467175960540771
+        ],
+        "dimensions": [
+          0.12999993562698364,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.070000015499176e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319876998964697,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.009",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          -1.046518087387085
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          1.046518087387085
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.046518087387085,
+        0.0,
+        1.046518087387085
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.1505179405212402,
+          -0.10399993509054184,
+          0.9425181150436401
+        ],
+        "bounds_max": [
+          -0.9425181150436401,
+          0.10400000214576721,
+          1.1505180597305298
+        ],
+        "dimensions": [
+          0.2079998254776001,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979187827876976e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636621959033379,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.010",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -1.2817175388336182
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          0.7400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.2817175388336182,
+        0.0,
+        0.7400000095367432
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.3467174768447876,
+          -0.06499995291233063,
+          0.675000011920929
+        ],
+        "bounds_max": [
+          -1.2167176008224487,
+          0.06499999761581421,
+          0.8050000071525574
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319871674731264,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.011",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -1.429570198059082
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          0.38305220007896423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.429570198059082,
+        0.0,
+        0.38305220007896423
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.4945701360702515,
+          -0.06499995291233063,
+          0.31805220246315
+        ],
+        "bounds_max": [
+          -1.3645702600479126,
+          0.06499999761581421,
+          0.44805219769477844
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319872929623775,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.012",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          -1.4800000190734863
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          1.8124772624167096e-16
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.4800000190734863,
+        0.0,
+        1.8124772624167096e-16
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.5839998722076416,
+          -0.10399993509054184,
+          -0.10400000214576721
+        ],
+        "bounds_max": [
+          -1.3760000467300415,
+          0.10400000214576721,
+          0.10400000214576721
+        ],
+        "dimensions": [
+          0.2079998254776001,
+          0.20799993723630905,
+          0.20800000429153442
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979190307429895e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636620733347134,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.013",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -1.429570198059082
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -0.38305220007896423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.429570198059082,
+        0.0,
+        -0.38305220007896423
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.4945701360702515,
+          -0.06499995291233063,
+          -0.44805219769477844
+        ],
+        "bounds_max": [
+          -1.3645702600479126,
+          0.06499999761581421,
+          -0.31805220246315
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319872929623775,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.014",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -1.2817175388336182
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -0.7400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.2817175388336182,
+        0.0,
+        -0.7400000095367432
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.3467174768447876,
+          -0.06499995291233063,
+          -0.8050000071525574
+        ],
+        "bounds_max": [
+          -1.2167176008224487,
+          0.06499999761581421,
+          -0.675000011920929
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319871674731266,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.015",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          -1.046518087387085
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          -1.046518087387085
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -1.046518087387085,
+        0.0,
+        -1.046518087387085
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.1505179405212402,
+          -0.10399993509054184,
+          -1.1505180597305298
+        ],
+        "bounds_max": [
+          -0.9425181150436401,
+          0.10400000214576721,
+          -0.9425181150436401
+        ],
+        "dimensions": [
+          0.2079998254776001,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979187827876976e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636621975333207,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.016",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -0.7400000095367432
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -1.2817175388336182
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -0.7400000095367432,
+        0.0,
+        -1.2817175388336182
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.8049999475479126,
+          -0.06499995291233063,
+          -1.3467175960540771
+        ],
+        "bounds_max": [
+          -0.675000011920929,
+          0.06499999761581421,
+          -1.2167174816131592
+        ],
+        "dimensions": [
+          0.12999993562698364,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.070000015499176e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319876998964697,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.017",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          -0.38305220007896423
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -1.429570198059082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -0.38305220007896423,
+        0.0,
+        -1.429570198059082
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.44805213809013367,
+          -0.06499995291233063,
+          -1.494570255279541
+        ],
+        "bounds_max": [
+          -0.3180522322654724,
+          0.06499999761581421,
+          -1.364570140838623
+        ],
+        "dimensions": [
+          0.12999990582466125,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.0699992406392666e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.001131987629995434,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.018",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          -2.7187158274506154e-16
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          -1.4800000190734863
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -2.7187158274506154e-16,
+        0.0,
+        -1.4800000190734863
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -0.10399990528821945,
+          -0.10399993509054184,
+          -1.5839999914169312
+        ],
+        "bounds_max": [
+          0.10399997234344482,
+          0.10400000214576721,
+          -1.3760000467300415
+        ],
+        "dimensions": [
+          0.20799987763166428,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979189997484496e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636622200081311,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.019",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          0.38305220007896423
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -1.429570198059082
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.38305220007896423,
+        0.0,
+        -1.429570198059082
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.3180522620677948,
+          -0.06499995291233063,
+          -1.494570255279541
+        ],
+        "bounds_max": [
+          0.44805216789245605,
+          0.06499999761581421,
+          -1.364570140838623
+        ],
+        "dimensions": [
+          0.12999990582466125,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.0699992406392666e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.001131987629995434,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.020",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          0.7400000095367432
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -1.2817175388336182
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.7400000095367432,
+        0.0,
+        -1.2817175388336182
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.6750000715255737,
+          -0.06499995291233063,
+          -1.3467175960540771
+        ],
+        "bounds_max": [
+          0.8050000071525574,
+          0.06499999761581421,
+          -1.2167174816131592
+        ],
+        "dimensions": [
+          0.12999993562698364,
+          0.12999995052814484,
+          0.13000011444091797
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.070000015499176e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319876998964699,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.021",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.10400000214576721,
+          0.0,
+          0.0,
+          1.046518087387085
+        ],
+        [
+          0.0,
+          0.10400000214576721,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.10400000214576721,
+          -1.046518087387085
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.046518087387085,
+        0.0,
+        -1.046518087387085
+      ],
+      "local_scale": [
+        0.10400000214576721,
+        0.10400000214576721,
+        0.10400000214576721
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.001124864094890654,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          0.9425181746482849,
+          -0.10399993509054184,
+          -1.1505180597305298
+        ],
+        "bounds_max": [
+          1.1505180597305298,
+          0.10400000214576721,
+          -0.9425181150436401
+        ],
+        "dimensions": [
+          0.20799988508224487,
+          0.20799993723630905,
+          0.20799994468688965
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.2979190307428473e-13,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.004636621889883309,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.022",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          1.2817175388336182
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -0.7400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.2817175388336182,
+        0.0,
+        -0.7400000095367432
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          1.2167176008224487,
+          -0.06499995291233063,
+          -0.8050000071525574
+        ],
+        "bounds_max": [
+          1.3467174768447876,
+          0.06499999761581421,
+          -0.675000011920929
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319871674731262,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Bead.023",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          0.06499999761581421,
+          0.0,
+          0.0,
+          1.429570198059082
+        ],
+        [
+          0.0,
+          0.06499999761581421,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.06499999761581421,
+          -0.38305220007896423
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.429570198059082,
+        0.0,
+        -0.38305220007896423
+      ],
+      "local_scale": [
+        0.06499999761581421,
+        0.06499999761581421,
+        0.06499999761581421
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.0002746249665506184,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          1.3645702600479126,
+          -0.06499995291233063,
+          -0.44805219769477844
+        ],
+        "bounds_max": [
+          1.4945701360702515,
+          0.06499999761581421,
+          -0.31805220246315
+        ],
+        "dimensions": [
+          0.12999987602233887,
+          0.12999995052814484,
+          0.12999999523162842
+        ],
+        "vertices": 482,
+        "edges": 992,
+        "faces": 512,
+        "triangles": 960,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 5.069995366336699e-14,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.0011319872929623778,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Fillet.009",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          7.549790126404332e-08,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.570796251296997,
+        -0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.503000020980835,
+          -0.023000111803412437,
+          -1.503000020980835
+        ],
+        "bounds_max": [
+          1.503000020980835,
+          0.023000111803412437,
+          1.503000020980835
+        ],
+        "dimensions": [
+          3.00600004196167,
+          0.046000223606824875,
+          3.00600004196167
+        ],
+        "vertices": 960,
+        "edges": 1920,
+        "faces": 960,
+        "triangles": 1920,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 1.8074188525118997e-11,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 0.014742514220977025,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Area",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          0.7999999523162842,
+          0.42752256989479065,
+          -0.42098039388656616,
+          -3.0
+        ],
+        [
+          -0.6000000238418579,
+          0.5700300931930542,
+          -0.5613070726394653,
+          -4.0
+        ],
+        [
+          7.412660352201783e-08,
+          0.701633870601654,
+          0.7125376462936401,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -3.0,
+        -4.0,
+        5.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.7776879668235779,
+        -7.412660352201783e-08,
+        -0.6435011625289917
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.9999999403953552,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Area.001",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          0.24253547191619873,
+          -0.5803189873695374,
+          0.7774357795715332,
+          4.0
+        ],
+        [
+          0.9701425433158875,
+          0.14507955312728882,
+          -0.19435888528823853,
+          -1.0
+        ],
+        [
+          1.1870238836309e-07,
+          0.8013624548912048,
+          0.5981791019439697,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        4.0,
+        -1.0,
+        3.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.9295694231987,
+        -1.1870238836309e-07,
+        1.3258178234100342
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.9999999403953552,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Area.002",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          -0.9701425433158875,
+          -0.17054638266563416,
+          0.1724454164505005,
+          1.0
+        ],
+        [
+          0.2425355464220047,
+          -0.68218594789505,
+          0.6897817254066467,
+          4.0
+        ],
+        [
+          5.594806395947671e-08,
+          0.711010754108429,
+          0.7031811475753784,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.0,
+        4.0,
+        4.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.7909345626831055,
+        -5.594806395947671e-08,
+        2.8966140747070312
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.9999999403953552,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Camera",
+      "type": "CAMERA",
+      "library": null,
+      "matrix_world": [
+        [
+          0.936329185962677,
+          -0.12650814652442932,
+          0.32754144072532654,
+          3.0
+        ],
+        [
+          0.35112348198890686,
+          0.33735501766204834,
+          -0.8734436631202698,
+          -8.0
+        ],
+        [
+          -1.0442938958021841e-08,
+          0.9328382611274719,
+          0.3602953255176544,
+          3.222296714782715
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        3.0,
+        -8.0,
+        3.222296714782715
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.202211856842041,
+        1.0442938958021841e-08,
+        0.3587707281112671
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.9999999403953552,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    }
+  ],
+  "captures": [],
+  "dependency_graph_mode": "VIEWPORT",
+  "instances": {
+    "count": 0,
+    "scope": "active view layer",
+    "geometry_audited": false
+  }
+}

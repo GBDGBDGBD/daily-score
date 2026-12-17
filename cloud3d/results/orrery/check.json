@@ -1,0 +1,48 @@
+{
+  "name": "orrery",
+  "blender": "4.5.3 LTS",
+  "objects": 36,
+  "triangles": 44348,
+  "nonmanifold_edges": 0,
+  "history": [
+    {
+      "scale": 6.183744430541992,
+      "extent": 0.5535714285714286,
+      "margin": 88,
+      "pixels": 19090
+    },
+    {
+      "scale": 4.333094120025635,
+      "extent": 0.7901785714285714,
+      "margin": 30,
+      "pixels": 38756
+    }
+  ],
+  "rear": {
+    "extent": 0.6964285714285714,
+    "margin": 55,
+    "pixels": 28760
+  },
+  "formats": {
+    "obj": {
+      "bytes": 3268048,
+      "triangles": 44348,
+      "sha256": "5ccfa8d977cfbe60f63e02167cf7c0dae2d626a84bf62974cffe082868b9c1ee"
+    },
+    "stl": {
+      "bytes": 2217484,
+      "triangles": 44348,
+      "sha256": "72dd80efc2e7625222c0a0c48cb12a78c4e1218f0b5aa066c562c1713e19ab51"
+    },
+    "glb": {
+      "bytes": 949080,
+      "triangles": 44348,
+      "sha256": "dfd7017946c0a69dc5b8d4cac1040c16e5662a86d0751ef0df075e8f3ab8e4cd"
+    },
+    "blend": {
+      "bytes": 2879096,
+      "triangles": 44348,
+      "sha256": "99e12d8cddc85b2ed17c61e33176a5c82113a9902bc8c8867bf25718c34eb68b"
+    }
+  }
+}

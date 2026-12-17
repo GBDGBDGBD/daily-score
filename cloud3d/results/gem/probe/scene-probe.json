@@ -1,0 +1,434 @@
+{
+  "schema": "blender-workbench.scene-probe.v1",
+  "blender_version": "4.5.3 LTS",
+  "source_blend": null,
+  "source_saved_by_probe": false,
+  "run_id": "667facafc53a4c578867d104426dc239",
+  "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/probe/scene-probe.json",
+  "output_directory": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/probe",
+  "status": "complete",
+  "scene": "Scene",
+  "view_layer": "ViewLayer",
+  "frame": 1,
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0
+  },
+  "original_render_settings": {
+    "engine": "CYCLES",
+    "resolution": [
+      448,
+      448
+    ],
+    "resolution_percentage": 100,
+    "pixel_aspect": [
+      1.0,
+      1.0
+    ],
+    "film_transparent": true,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "display_device": "sRGB",
+    "view_transform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "compositing": true,
+    "sequencer": true,
+    "multiview": false,
+    "cycles_samples": 8,
+    "cycles_adaptive_sampling": true
+  },
+  "pixel_convention": "Top-left origin, continuous image-edge coordinates: x=ndc.x*width, y=(1-ndc.y)*height.",
+  "landmark_semantics": "Object-local coordinates transformed by evaluated object matrix; not bound to deformed vertices. Occlusion is not tested.",
+  "limitations": [
+    "Topology is evaluated in the active viewport dependency graph, not the render dependency graph. Render-dependent nodes, modifiers and visibility can differ.",
+    "Geometry checks are diagnostics, not CAD validity, manufacturing suitability, intersection or complete manifoldness proof."
+  ],
+  "objects": [
+    {
+      "name": "Amber",
+      "type": "MESH",
+      "library": null,
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "audited",
+        "space": "world",
+        "evaluation_mode": "VIEWPORT",
+        "bounds_min": [
+          -1.0,
+          -0.9510565400123596,
+          -0.8100000023841858
+        ],
+        "bounds_max": [
+          1.0,
+          0.9510565400123596,
+          0.33000001311302185
+        ],
+        "dimensions": [
+          2.0,
+          1.9021130800247192,
+          1.1400000154972076
+        ],
+        "vertices": 40,
+        "edges": 70,
+        "faces": 32,
+        "triangles": 76,
+        "zero_area_faces": 0,
+        "zero_area_threshold_world_squared": 8.917634204534757e-12,
+        "loose_edges": 0,
+        "boundary_edges": 0,
+        "edges_with_more_than_two_faces": 0,
+        "nonmanifold_edges": 0,
+        "inconsistently_wound_edges": 0,
+        "connected_components": 1,
+        "edge_closed": true,
+        "signed_volume_world_cubed": 1.6214337554362526,
+        "volume_qualification": "Algebraic volume of an edge-closed, consistently wound mesh; self-intersections, vertex manifoldness, overlapping components and physical validity are not checked. Negative scale or reversed winding can change its sign."
+      }
+    },
+    {
+      "name": "Area",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          0.7999999523162842,
+          0.4340885877609253,
+          -0.4142066538333893,
+          -3.0
+        ],
+        [
+          -0.6000000238418579,
+          0.578784704208374,
+          -0.552275538444519,
+          -4.0
+        ],
+        [
+          -3.151427563352627e-08,
+          0.6903443932533264,
+          0.7234808802604675,
+          5.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        -3.0,
+        -4.0,
+        5.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.7619649767875671,
+        3.151427563352627e-08,
+        -0.6435011625289917
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Area.001",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          0.24253547191619873,
+          -0.5994226336479187,
+          0.7628034353256226,
+          4.0
+        ],
+        [
+          0.9701425433158875,
+          0.1498555839061737,
+          -0.1907007098197937,
+          -1.0
+        ],
+        [
+          -3.17612567357628e-08,
+          0.7862797379493713,
+          0.6178706884384155,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        4.0,
+        -1.0,
+        3.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.9047645926475525,
+        3.17612567357628e-08,
+        1.3258178234100342
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Area.002",
+      "type": "LIGHT",
+      "library": null,
+      "matrix_world": [
+        [
+          -0.9701425433158875,
+          -0.17387863993644714,
+          0.16908490657806396,
+          1.0
+        ],
+        [
+          0.2425355464220047,
+          -0.6955149173736572,
+          0.6763398051261902,
+          4.0
+        ],
+        [
+          2.9300247561536708e-08,
+          0.6971550583839417,
+          0.7169203758239746,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        1.0,
+        4.0,
+        4.0
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        0.7714215517044067,
+        -2.9300247561536708e-08,
+        2.8966140747070312
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 1.0,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    },
+    {
+      "name": "Camera",
+      "type": "CAMERA",
+      "library": null,
+      "matrix_world": [
+        [
+          0.936329185962677,
+          -0.12650814652442932,
+          0.32754144072532654,
+          3.0
+        ],
+        [
+          0.35112348198890686,
+          0.33735501766204834,
+          -0.8734436631202698,
+          -8.0
+        ],
+        [
+          -1.0442938958021841e-08,
+          0.9328382611274719,
+          0.3602953255176544,
+          3.059999942779541
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "local_location": [
+        3.0,
+        -8.0,
+        3.059999942779541
+      ],
+      "local_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "local_rotation_mode": "XYZ",
+      "local_rotation_quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "local_rotation_euler": [
+        1.202211856842041,
+        1.0442938958021841e-08,
+        0.3587707281112671
+      ],
+      "local_rotation_axis_angle": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "world_determinant": 0.9999999403953552,
+      "hide_render": false,
+      "hide_viewport": false,
+      "visible_in_view_layer": true,
+      "modifiers": [],
+      "render_geometry_may_differ": false,
+      "geometry": {
+        "status": "not_audited",
+        "reason": "Object type is not supported for mesh conversion."
+      }
+    }
+  ],
+  "captures": [],
+  "dependency_graph_mode": "VIEWPORT",
+  "instances": {
+    "count": 0,
+    "scope": "active view layer",
+    "geometry_audited": false
+  }
+}

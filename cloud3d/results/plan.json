@@ -1,0 +1,33 @@
+{
+  "schema": "quality_refinement_autoloop_plan.v1",
+  "feedback": "silhouette scale and shape; verify exported glb",
+  "artifact": "",
+  "primary_failure": "geometry",
+  "failure_dimensions": [
+    "geometry",
+    "export_truth"
+  ],
+  "candidate_skills": [
+    "animation-quality-gate",
+    "blender-export",
+    "contour-to-mesh",
+    "landmark-fit-repair",
+    "texture-driven-mesh-fitting"
+  ],
+  "phases": [
+    "freeze_baseline",
+    "capture_evidence",
+    "diagnose",
+    "decide_skill_gap",
+    "sanitize_lesson",
+    "patch_skill_if_needed",
+    "validate_skill",
+    "repair_product",
+    "release_prep_if_requested"
+  ],
+  "hard_gates": [
+    "do_not_rebuild_before_skill_gap_decision",
+    "do_not_publish_project_specific_terms",
+    "run_validation_report_before_final"
+  ]
+}

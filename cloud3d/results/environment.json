@@ -1,0 +1,20 @@
+{
+  "os": "Linux",
+  "arch": "x86_64",
+  "cores": 4,
+  "quota": null,
+  "memory_limit": null,
+  "free_bytes": 93009104896,
+  "root": false,
+  "display": false,
+  "cuda_device": false,
+  "writable": true,
+  "github_run": "50053680144",
+  "revision": "f9f411f19cb2920decbe9fab0ee2755601f1bfa9",
+  "tls": {
+    "github.com": "TLSv1.3",
+    "download.blender.org": "TLSv1.3",
+    "pypi.org": "TLSv1.3",
+    "projects.blender.org": "TLSv1.3"
+  }
+}

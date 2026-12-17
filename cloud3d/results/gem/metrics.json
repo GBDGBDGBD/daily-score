@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "status": "diagnostic",
+  "reference": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/pass0.png",
+  "candidate": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/hero.png",
+  "spec": null,
+  "source_dimensions_wh": {
+    "reference": [
+      448,
+      448
+    ],
+    "candidate": [
+      448,
+      448
+    ]
+  },
+  "comparison_dimensions_wh": [
+    448,
+    448
+  ],
+  "fit": "none",
+  "measurement_notes": [
+    "Distances use comparison-canvas pixels and rasterized contour samples.",
+    "Bboxes are half-open [x0,y0,x1,y1]. Centroid deltas are candidate minus reference.",
+    "Counts describe segmented 2D components/holes, not verified mesh features.",
+    "Segmentation, camera, lighting and occlusion can affect measurements.",
+    "Opaque inputs without explicit masks/HSV remain visual-only; no fabricated scores."
+  ],
+  "raw": {
+    "status": "measured",
+    "reference": {
+      "area_px": 23822,
+      "bbox_xyxy": [
+        108,
+        135,
+        340,
+        289
+      ],
+      "centroid_xy": [
+        223.67378893459826,
+        205.81886491478465
+      ],
+      "components": 1,
+      "enclosed_holes": 0
+    },
+    "candidate": {
+      "area_px": 55901,
+      "bbox_xyxy": [
+        46,
+        88,
+        402,
+        324
+      ],
+      "centroid_xy": [
+        223.7415073075616,
+        196.37759610740417
+      ],
+      "components": 1,
+      "enclosed_holes": 0
+    },
+    "silhouette_iou": 0.4261462227867122,
+    "symmetric_contour_distance_px": {
+      "mean": 42.76609420776367,
+      "p95": 61.249473571777344
+    },
+    "centroid_delta_xy": [
+      0.06771837296332706,
+      -9.441268807380482
+    ],
+    "component_count_delta": 0,
+    "enclosed_hole_count_delta": 0,
+    "count_min_area_px": 4
+  },
+  "regions": [],
+  "landmarks": [],
+  "alignment": {
+    "requested": "bbox",
+    "applied": true,
+    "candidate_affine_2x3": [
+      [
+        0.651685393258427,
+        0.0,
+        77.84831460674155
+      ],
+      [
+        0.0,
+        0.651685393258427,
+        77.57865168539325
+      ]
+    ],
+    "note": "Uniform bbox fit removes translation/scale only; it is not camera calibration."
+  },
+  "aligned": {
+    "status": "measured",
+    "reference": {
+      "area_px": 23822,
+      "bbox_xyxy": [
+        108,
+        135,
+        340,
+        289
+      ],
+      "centroid_xy": [
+        223.67378893459826,
+        205.81886491478465
+      ],
+      "components": 1,
+      "enclosed_holes": 0
+    },
+    "candidate": {
+      "area_px": 23735,
+      "bbox_xyxy": [
+        108,
+        135,
+        340,
+        289
+      ],
+      "centroid_xy": [
+        223.66008005055824,
+        205.54518643353697
+      ],
+      "components": 1,
+      "enclosed_holes": 0
+    },
+    "silhouette_iou": 0.9935026827632462,
+    "symmetric_contour_distance_px": {
+      "mean": 0.2924528419971466,
+      "p95": 1.0
+    },
+    "centroid_delta_xy": [
+      -0.013708884040028124,
+      -0.27367848124768557
+    ],
+    "component_count_delta": 0,
+    "enclosed_hole_count_delta": 0,
+    "count_min_area_px": 4
+  },
+  "aligned_landmarks": [],
+  "artifacts": {
+    "report": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/comparison/report.json",
+    "overlay": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/comparison/overlay.png",
+    "side_by_side": "/home/runner/work/daily-score/daily-score/cloud3d/runs/studio.ZTh63YIN/gem/comparison/side_by_side.png"
+  }
+}

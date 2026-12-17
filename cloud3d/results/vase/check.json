@@ -1,0 +1,48 @@
+{
+  "name": "vase",
+  "blender": "4.5.3 LTS",
+  "objects": 4,
+  "triangles": 12796,
+  "nonmanifold_edges": 0,
+  "history": [
+    {
+      "scale": 4.642560005187988,
+      "extent": 0.5736607142857143,
+      "margin": 92,
+      "pixels": 32114
+    },
+    {
+      "scale": 3.3712079524993896,
+      "extent": 0.7879464285714286,
+      "margin": 43,
+      "pixels": 60895
+    }
+  ],
+  "rear": {
+    "extent": 0.6897321428571429,
+    "margin": 66,
+    "pixels": 46953
+  },
+  "formats": {
+    "obj": {
+      "bytes": 742873,
+      "triangles": 12796,
+      "sha256": "0a9dceba15edc08776b9f4625e6db726a758a6c51ba5212a3b2e13353877c193"
+    },
+    "stl": {
+      "bytes": 639884,
+      "triangles": 12796,
+      "sha256": "ed053038b95db63de995231a12c2ca95d54bddfcb9f6acd9f7edd9651d8f26f2"
+    },
+    "glb": {
+      "bytes": 250616,
+      "triangles": 12796,
+      "sha256": "141d3674e7f5be84b04c3778870eb5590537d0ff067ab8c3218574148106ef2b"
+    },
+    "blend": {
+      "bytes": 980158,
+      "triangles": 12796,
+      "sha256": "a9e27fd51dcd4f656b37bbf549f1cd66253db32e2ad844b30abbe6b4959c0d71"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "gem",
+  "blender": "4.5.3 LTS",
+  "objects": 1,
+  "triangles": 76,
+  "nonmanifold_edges": 0,
+  "history": [
+    {
+      "scale": 3.7200000286102295,
+      "extent": 0.515625,
+      "margin": 108,
+      "pixels": 23822
+    },
+    {
+      "scale": 2.428006410598755,
+      "extent": 0.7924107142857143,
+      "margin": 46,
+      "pixels": 55901
+    }
+  ],
+  "rear": {
+    "extent": 0.7165178571428571,
+    "margin": 63,
+    "pixels": 42019
+  },
+  "formats": {
+    "obj": {
+      "bytes": 3125,
+      "triangles": 76,
+      "sha256": "32dbf5965a225b2b691a2826ec624f3be472aac626bc40164c347c78b7674190"
+    },
+    "stl": {
+      "bytes": 3884,
+      "triangles": 76,
+      "sha256": "8c22689724c68961491a1d31041e9cdfdcb68934d2b80a21d17d86815e79fbb9"
+    },
+    "glb": {
+      "bytes": 4880,
+      "triangles": 76,
+      "sha256": "62a981ef3fbc447b332dff6e67ee3e6785e873bcacba3535b270372f700241bc"
+    },
+    "blend": {
+      "bytes": 416697,
+      "triangles": 76,
+      "sha256": "f09965b891ffd1a5850ea27c5e120e669386f691d14d9ff68b563d97da458d43"
+    }
+  }
+}
