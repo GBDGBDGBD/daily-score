@@ -14,4 +14,4 @@
 
 - 只运行受信任分支的脚本，关闭 checkout 持久凭据。归档步骤用短期 GitHub token 写建模分支，禁止强推。不向不可信 PR 提供写权限。模型文件和任意 Python 仍应按不可信输入隔离，禁用自动运行不能代替沙箱。
 - Blender 二进制核对 SHA-256，Actions 使用指定提交，Python 依赖锁版本并仅安装二进制包。系统包、基础镜像和 PyPI 未做完整离线镜像。需要联网初始化，运行期间网络探针仅测试 TLS，不上传输入。没有购买 GPU、外部模型服务或使用网站的服务器。
-- 当前 Codex 桌面会话运行于 macOS，已保存的默认云环境未列出关联仓库，网页版需要登录。未在 Codex Cloud 容器内测量权限或资源。GitHub Actions 的环境实测单独保存在 results/environment.json，不能据此推断 Codex 的配额。
+- Codex Cloud 已单独实测，见 [云端运行报告](CODEX-CLOUD.md)。GitHub Actions 的环境实测单独保存在 results/environment.json。
