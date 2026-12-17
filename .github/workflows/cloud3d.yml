@@ -1,0 +1,24 @@
+name: Cloud Blender
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/cloud-blender, main]
+    paths: ['cloud3d/**', '.agents/skills/**', '.github/workflows/cloud3d.yml', '!cloud3d/results/**']
+permissions:
+  contents: read
+jobs:
+  studio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: bash cloud3d/setup.sh
+      - run: bash cloud3d/run.sh
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: cloud3d
+          path: cloud3d/runs/
+          if-no-files-found: error
