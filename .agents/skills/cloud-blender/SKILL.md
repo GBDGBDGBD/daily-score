@@ -1,0 +1,5 @@
+---
+name: cloud-blender
+description: Use for unattended Blender Python modeling, image-guided geometry, CPU rendering, multi-format round trips and visual review on Linux cloud runners.
+---
+Work from the repository root. Read cloud3d/README.md. Use bash cloud3d/setup.sh during network-enabled provisioning and bash cloud3d/run.sh during execution. Use approved static recipes only. For new shapes add a reviewed builder in cloud3d/studio.py. Keep input and output roots separate. Never run embedded Python from supplied models. No socket bridge, no display, no account tokens. Inspect rendered PNGs and JSON, compare silhouette and material response separately, bound retries and record unresolved errors. Export BLEND, GLB, OBJ with MTL and STL. Read sibling blender-workbench/references/inspection.md for image metrics and create-3d-model/references/capability-map.md for modeling modules. Cloud entry points replace all desktop MCP instructions. Do not edit the web app or send references to external providers.
