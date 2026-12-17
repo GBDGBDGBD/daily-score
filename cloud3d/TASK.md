@@ -1,0 +1,3 @@
+# Cloud Blender handoff
+
+Repository GBDGBDGBD/daily-score, branch codex/cloud-blender. Scope is the headless studio only. Leave the website, personal credentials, user references and database alone. Build Linux CPU Blender, audit cloud access, analyze approved images, generate three levels of model complexity, inspect Cycles renders and four interchange formats, and record reproducible evidence. See README.md and REVIEW.md for commands and scope. For future jobs use the cloud-blender skill. Check summary.json, environment.json and contact.jpg after every run. Do not infer Codex runtime limits from a GitHub-hosted runner. No local machine or MCP daemon is required.

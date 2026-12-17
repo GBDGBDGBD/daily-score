@@ -5,7 +5,7 @@ on:
     branches: [codex/cloud-blender, main]
     paths: ['cloud3d/**', '.agents/skills/**', '.github/workflows/cloud3d.yml', '!cloud3d/results/**']
 permissions:
-  contents: read
+  contents: write
 jobs:
   studio:
     runs-on: ubuntu-24.04
@@ -22,3 +22,16 @@ jobs:
           name: cloud3d
           path: cloud3d/runs/
           if-no-files-found: error
+      - name: Archive validated cloud outputs on the studio branch
+        if: github.ref == 'refs/heads/codex/cloud-blender' && success()
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p cloud3d/results
+          cp -R cloud3d/runs/studio.*/. cloud3d/results/
+          git add -f -- cloud3d/results
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Archive verified Blender outputs from run $GITHUB_RUN_ID"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/codex/cloud-blender

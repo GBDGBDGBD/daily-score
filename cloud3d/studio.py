@@ -90,7 +90,6 @@ def run(key):
     d=OUT/key;d.mkdir()
     build(key)
     objs=list(s.objects)
-    coords=[o.matrix_world@Vector(p) for o in objs for p in o.bound_box]
     b.context.view_layer.update()
     coords=np.array([list(o.matrix_world@Vector(p)) for o in objs for p in o.bound_box])
     center=Vector((coords.max(0)+coords.min(0))/2)
