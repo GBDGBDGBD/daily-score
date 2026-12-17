@@ -11,7 +11,7 @@
 
 ## 在云主机或已绑定仓库的 Codex 环境运行
 
-选择本分支，Linux x86_64、Python 3.11 或 3.12、apt 和 root 或无交互 sudo。联网初始化需要 Ubuntu 软件源、download.blender.org、PyPI 和 files.pythonhosted.org。首次运行和刷新环境都执行下面第一行。第二行启动建模，第三行查看本次主机的权限与网络，不应拿别的主机数据替代。
+选择本分支，Linux x86_64、Python 3.11 或 3.12、有管理员权限时用 apt 安装系统库。无 sudo 的 Codex Cloud 可复用已安装的系统库、curl、xz 和 Python venv。联网初始化需要 Ubuntu 软件源、download.blender.org 或 mirror.clarkson.edu/blender（同一 SHA-256 校验）、PyPI 和 files.pythonhosted.org。首次运行和刷新环境都执行下面第一行。第二行启动建模，第三行查看本次主机的权限与网络，不应拿别的主机数据替代。
 
 ```bash
 bash cloud3d/setup.sh
